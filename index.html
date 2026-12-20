@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>OldPad Bridge</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <p class="eyebrow">OPEN-SOURCE COMPATIBILITY TOOL</p>
+      <h1>OldPad Bridge</h1>
+      <p class="lede">A small, honest launcher for older iPads. Check your browser, then open the official web experience that has the best chance of working.</p>
+      <div id="device-summary" class="device-summary">Checking this iPad locally…</div>
+    </header>
+
+    <section class="notice" aria-labelledby="limits-title">
+      <h2 id="limits-title">Important limitation</h2>
+      <p>This tool cannot install a newer Safari or bypass app requirements. Safari is updated through iOS/iPadOS. If a service requires a newer browser, the safe fix is an OS upgrade or a newer device.</p>
+    </section>
+
+    <section aria-labelledby="services-title">
+      <div class="section-heading">
+        <h2 id="services-title">Official services</h2>
+        <button id="refresh" class="secondary" type="button">Re-check</button>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-top"><span class="icon youtube">▶</span><div><h3>YouTube</h3><p class="muted">Official mobile website</p></div></div>
+          <p>Use YouTube in Safari. Playback depends on JavaScript, TLS support, and the device's media capabilities.</p>
+          <div id="youtube-status" class="status">Checking…</div>
+          <a class="button" href="https://m.youtube.com/">Open YouTube</a>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="icon discord">◌</span><div><h3>Discord</h3><p class="muted">Official web client</p></div></div>
+          <p>Discord currently requires Safari 15.4+ for web support and does not support its mobile-browser experience.</p>
+          <div id="discord-status" class="status">Checking…</div>
+          <a class="button" href="https://discord.com/app">Open Discord</a>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="icon safari">◉</span><div><h3>Safari</h3><p class="muted">Apple's built-in browser</p></div></div>
+          <p>Safari is part of iOS/iPadOS. Install the newest OS update offered in Settings to get the newest Safari available for this iPad.</p>
+          <div id="safari-status" class="status">Checking…</div>
+          <a class="button" href="https://support.apple.com/en-us/102665">Apple update help</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="diagnostics" aria-labelledby="diagnostics-title">
+      <div class="section-heading"><h2 id="diagnostics-title">Local diagnostics</h2><button id="copy" class="secondary" type="button">Copy report</button></div>
+      <pre id="report" class="report">Waiting for a local check…</pre>
+    </section>
+
+    <footer><p>OldPad Bridge is independent and is not affiliated with Apple, Google, YouTube, or Discord.</p><p><a href="README.md">Project information</a> · <a href="LICENSE">MIT License</a></p></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
